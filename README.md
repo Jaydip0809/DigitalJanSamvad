@@ -4,7 +4,7 @@
 [![Node.js](https://img.shields.io/badge/Node.js-20+-success)](https://nodejs.org)
 [![Next.js](https://img.shields.io/badge/Next.js-14+-000000)](https://nextjs.org)
 [![MongoDB](https://img.shields.io/badge/MongoDB-7.0+-13aa52)](https://mongodb.com)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen)](https://github.com/BhumilNariya/DigitalJanSamvad)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen)](https://github.com/jaydip0809/DigitalJanSamvad)
 
 > **Empowering Citizen-Government Communication Digitally**
 
@@ -186,7 +186,7 @@ DigitalJanSamvad/
 ### Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/BhumilNariya/DigitalJanSamvad.git
+git clone https://github.com/jaydip0809/DigitalJanSamvad.git
 cd DigitalJanSamvad
 ```
 
@@ -402,24 +402,7 @@ lsof -i :5000 | grep LISTEN | awk '{print $2}' | xargs kill -9
 
 This project is licensed under the **MIT License** - see [LICENSE](LICENSE) file for details.
 
-**© 2026 Bhumil Nariya** - All rights reserved for original work.
-
----
-
-## 👨‍💼 Author
-
-**Bhumil Nariya**
-- GitHub: [@BhumilNariya](https://github.com/BhumilNariya)
-- Email: [your-email@example.com]
-
----
-
-## 📞 Support
-
-For issues, questions, or suggestions:
-1. Check [Troubleshooting](#troubleshooting) section
-2. Open a [GitHub Issue](https://github.com/BhumilNariya/DigitalJanSamvad/issues)
-3. Start a [Discussion](https://github.com/BhumilNariya/DigitalJanSamvad/discussions)
+**© 2026 Jaydip Chauhan** - All rights reserved for original work.
 
 ---
 
